@@ -21,7 +21,6 @@ Keep the hub in a normal folder such as Documents, not in Program Files.
 ## Other downloads
 
 - `AnyMod-Script.zip`: only the Any Mod part, as a readable PowerShell script.
-- `ModHub-Web.zip`: an early version that runs in your browser from your own PC.
 
 ## Good to know
 
